@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurul Quran: Islamic Spiritual Guidance</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Nurul Quran - Your comprehensive guide to the Holy Quran, Hadith, and Islamic spiritual wisdom. Explore 114 Surahs with Tafseer, translations, and audio.">
+    <meta name="keywords" content="Quran, Islam, Tafseer, Hadith, Islamic Guidance, Spiritual Wisdom, Nurul Quran, Quran Urdu, Quran English">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nurulquran.com/">
+    <meta name="google-site-verification" content="GOOGLE_VERIFICATION_CODE">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nurulquran.com/">
+    <meta property="og:title" content="Nurul Quran: Islamic Spiritual Guidance">
+    <meta property="og:description" content="Your comprehensive guide to the Holy Quran, Hadith, and Islamic spiritual wisdom.">
+    <meta property="og:image" content="https://nurulquran.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nurulquran.com/">
+    <meta property="twitter:title" content="Nurul Quran: Islamic Spiritual Guidance">
+    <meta property="twitter:description" content="Your comprehensive guide to the Holy Quran, Hadith, and Islamic spiritual wisdom.">
+    <meta property="twitter:image" content="https://nurulquran.com/og-image.jpg">
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#c9a84c">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nurul Quran">
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Favicon Links -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%AD%90&lt;/text&gt;&lt;/svg&gt;">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Nurul Quran",
+      "url": "https://nurulquran.com",
+      "description": "Comprehensive guide to the Holy Quran, Hadith, and Islamic spiritual wisdom.",
+      "applicationCategory": "EducationApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0"
+      }
+    }
+    </script>
+
+    <script src="js/checkout.js"></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(reg => console.log('Service Worker registered'))
+            .catch(err => console.log('Service Worker registration failed', err));
+        });
+      }
+    </script>
+
+    <style>
+      :root {
+        --nav-bg: #1a1a2e;
+        --nav-gold: #c9a84c;
+        --nav-height: 70px;
+      }
+      body { margin: 0; font-family: 'Inter', sans-serif; background-color: #1a1a2e; color: #ffffff; padding-top: var(--nav-height); }
+      
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: var(--nav-height);
+        background: var(--nav-bg);
+        border-bottom: 1px solid var(--nav-gold);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+      }
+      .nav-container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo { font-size: 1.3rem; font-weight: bold; color: var(--nav-gold); display: flex; align-items: center; gap: 0.5rem; }
+      .nav-links { display: flex; gap: 1.2rem; align-items: center; }
+      .nav-links a { color: var(--nav-gold); text-decoration: none; font-weight: 600; font-size: 0.85rem; transition: opacity 0.2s; white-space: nowrap; }
+      .nav-links a:hover { opacity: 0.8; }
+      .hamburger { display: none; background: none; border: none; color: var(--nav-gold); font-size: 1.8rem; cursor: pointer; padding: 0; }
+
+      @media (max-width: 1023px) {
+        .hamburger { display: block; }
+        .nav-links {
+          display: none;
+          flex-direction: column;
+          position: absolute;
+          top: var(--nav-height);
+          left: 0;
+          width: 100%;
+          background: var(--nav-bg);
+          border-bottom: 1px solid var(--nav-gold);
+          padding: 0.5rem 0;
+          gap: 0;
+        }
+        .nav-links.active { display: flex; }
+        .nav-links a { padding: 1rem 2rem; border-bottom: 1px solid rgba(201, 168, 76, 0.1); width: 100%; box-sizing: border-box; }
+      }
+
+      .static-footer { padding: 2rem; background: #1a1a2e; border-top: 1px solid #c9a84c; text-align: center; font-size: 0.8rem; color: #888; }
+      .static-footer a { color: #c9a84c; text-decoration: none; margin: 0 0.5rem; }
+      .static-footer .heart { color: #ff4d4d; }
+      
+      #root:not(:empty) ~ .navbar, #root:not(:empty) ~ .static-footer { display: none; }
+      #root:not(:empty) { padding-top: 0; }
+      body:has(#root:not(:empty)) { padding-top: 0; }
+    </style>
+    <script type="module" crossorigin src="js/index-D2Lco-SH.js"></script>
+    <link rel="stylesheet" crossorigin href="css/index-BrtKHGec.css">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="logo">&#11088; Nurul Quran</div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+        <nav class="nav-links" id="nav-links">
+          <a href="/index.html">Home</a>
+          <a href="/quran.html">Quran</a>
+          <a href="/tafseer.html">Tafseer</a>
+          <a href="/hadith.html">Hadith</a>
+          <a href="/azkar.html">Azkar</a>
+          <a href="/tasawwuf.html">Tasawwuf</a>
+          <a href="#" id="static-ai-chat">AI Chat</a>
+          <a href="/finance/halal-stocks.html">Halal Stocks</a>
+          <a href="/community/qa.html">Community</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/privacy-policy.html">Privacy</a>
+          <a href="/profile.html">Bookmarks</a>
+        </nav>
+      </div>
+    </header>
+
+    <div id="root"></div>
+
+    <script>
+      // Hamburger Menu Toggle
+      const hamburger = document.getElementById('hamburger');
+      const navLinks = document.getElementById('nav-links');
+      if (hamburger && navLinks) {
+        hamburger.addEventListener('click', () => {
+          navLinks.classList.toggle('active');
+        });
+        // Close menu when clicking a link
+        navLinks.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+          });
+        });
+        // AI Chat handler
+        const aiChat = document.getElementById('static-ai-chat');
+        if (aiChat) {
+          aiChat.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.dispatchEvent(new CustomEvent('open-ai-chat'));
+          });
+        }
+      }
+    </script>
+
+    <footer class="static-footer">
+      <p>&copy; 2026 Nurul Quran. All rights reserved.</p>
+      <p>
+        <a href="/about.html">About</a> | 
+        <a href="/contact.html">Contact</a> | 
+        <a href="/privacy-policy.html">Privacy Policy</a>
+      </p>
+      <p>Made with <span class="heart">&#10084;&#65039;</span> for the Ummah</p>
+    </footer>
+  </body>
+</html>
